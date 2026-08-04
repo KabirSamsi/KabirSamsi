@@ -21,13 +21,13 @@ For a more in-depth look at what I do, visit my website <a href="https://kabirsa
 ## Tools & Technologies 🔧
 
 ### Languages
-  - C++, Java, Rust, Python, TypeScript, C, OCaml, Scala, Kotlin, Haskell, Swift, Julia, Ruby, HTML/CSS
+  - C++, Python, Rust, C, Java, TypeScript, OCaml, Scala, Kotlin, Haskell, Swift, Julia, Ruby, HTML/CSS
 
 ### Frameworks/Tools
-  - **Fullstack**: React, Vue, Node, Express, Angular, AJAX, Flask, Bootstrap, template engines (JSP, EJS)
-  - **ML/Data**:  PyTorch, TensorFlow/Keras, SQL, MongoDB, Pandas, MapReduce, ScikitLearn, Hugging Face
-  - **Systems/Compilers**: LLVM, MLIR, CUDA, Triton, [Rocq Prover](https://coq.inria.fr/), Assembly (RISC-V, x86), Verilog, Parser Generators
-  - **Other**: LaTeX, Docker, Git, Nginx
+  - **Machine Learning**: PyTorch, TensorFlow/Keras, Pandas, Hugging Face
+  - **Compilers/Low-Level**: LLVM, MLIR, CUDA, Triton, Assembly (RISC-V, x86)
+  - **Fullstack**: MERN, SQL, Angular, Vue, AJAX, Flask
+  - **Other**: [Rocq Prover](https://coq.inria.fr/), Kubernetes, Docker, LaTeX, Git
 
 ## Projects 🌱
 Check some of my larger public projects on GitHub including <a href="https://github.com/Saberchat/saberchat" target="_blank">Saberchat</a> (platform for schools & community organizations) and <a href="https://github.com/KabirSamsi/find-your-bird/" target="_blank">FindYourBird</a> (ID and information site for amateur birders). At some point I'll get them back on the internet. In my spare time, I like to hack on:

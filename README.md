@@ -25,7 +25,7 @@ For a more in-depth look at what I do, visit my website <a href="https://kabirsa
 
 ### Frameworks/Tools
   - **Machine Learning**: PyTorch, TensorFlow/Keras, Pandas, Hugging Face
-  - **Compilers/Low-Level**: LLVM, MLIR, CUDA, Triton, Assembly (RISC-V, x86)
+  - **Compilers/Low-Level**: LLVM, MLIR, CUDA, Triton, Mojo
   - **Fullstack**: MERN, SQL, Angular, Vue, AJAX, Flask
   - **Other**: [Rocq Prover](https://coq.inria.fr/), Kubernetes, Docker, LaTeX, Git
 

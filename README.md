@@ -15,7 +15,7 @@
 
   - 🔬 Researched compilers, programming languages and hardware for networking and packet scheduling at [CAPRA](https://github.com/cucapra) with <a href="https://www.cs.cornell.edu/~asampson/">Dr. Adrian Sampson</a> and <a href="https://www.cs.cornell.edu/~amohan/">Anshuman Mohan</a>.
 
-  - 👨🏽‍🏫 Put [fun] in [functional programming at Cornell](https://cs3110.github.io/textbook/chapters/preface/about.html) (FA23-SP25). Raised critters at Cornell's [Honors DS & OOP course](https://www.cs.cornell.edu/courses/cs2112/2024fa/) (FA25). Taught people who know much more than I do [how to build great software at Cornell](https://www.cs.cornell.edu/courses/cs5150/2026sp/) (SP26).
+  - 👨🏽‍🏫 Put [fun] in [functional programming at Cornell](https://cs3110.github.io/textbook/chapters/preface/about.html) (FA23-SP25). Raised critters at Cornell's [Honors DS & OOP course](https://www.cs.cornell.edu/courses/cs2112/2025fa/) (FA25). Taught people who know much more than I do [how to build great software at Cornell](https://www.cs.cornell.edu/courses/cs5150/2026sp/) (SP26).
 
 I'm fond of music, birds, linguistics, baking and sports of all forms as well.
 

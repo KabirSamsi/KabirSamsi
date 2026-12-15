@@ -4,9 +4,12 @@
 
 - I like compilers, machine learning, programming languages, math and other stuff; I also dabble a fair bit in fullstack development. Broadly, I like software abstractions that make life easier for both humans & hardware.
 
-- 👨🏽‍💻 I currently work on machine learning compilers at <a href="https://qualcomm.com/">Qualcomm</a>. My work includes optimizing PyTorch lowering techniques and inference compilers within the [AI Cloud Suite](https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra").
+- 👨🏽‍💻 I currently work on machine learning compilers at <a href="https://qualcomm.com/">Qualcomm</a>, within the <a href="https://www.modular.com/">Modular Org</a>. More specifically, I work on:
+  - The <a href="https://mojolang.org/">Mojo</a> language and compiler - the systems language for the AI era.
 
-- 👨🏽‍🎓 I studied CS & Math at **<a href="https://www.cornell.edu/">Cornell University</a>**, with a concentration in [Programming Languages (PL) and Compilers](https://pl.cs.cornell.edu/). While there, I worked on a couple of fun things:
+  - Deep learning compilers for AI workloads on the <a href="https://max.modular.com/">MAX</a> inference stack, targeting Qualcomm's <a href="https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-cent">latest hardware</a>.
+
+- 👨🏽‍🎓 I studied CS & Math at **<a href="https://www.cornell.edu/">Cornell University</a>**, with a concentration in [Programming Languages and Compilers](https://pl.cs.cornell.edu/). While there, I worked on a couple of fun things:
 
   - 🧱 Led the development of Cornell's course management software at [CMSX](https://www.cs.cornell.edu/projects/cms/cmsx/) with <a href="https://www.cs.cornell.edu/andru/">Dr. Andrew Myers</a>.
 
@@ -21,13 +24,14 @@ For a more in-depth look at what I do, visit my website <a href="https://kabirsa
 ## Tools & Technologies 🔧
 
 ### Languages
-  - C++, Python, Rust, C, Java, TypeScript, OCaml, Scala, Kotlin, Haskell, Swift, Julia, Ruby, HTML/CSS
+  - C++, Rust, C, Python, Mojo, Java, TypeScript, OCaml, Scala, Kotlin, Haskell, Swift, Julia, Ruby
 
 ### Frameworks/Tools
-  - **Machine Learning**: PyTorch, TensorFlow/Keras, Pandas, Hugging Face
-  - **Compilers/Low-Level**: LLVM, MLIR, CUDA, Triton, Mojo
+  - **Compiler Frameworks**: LLVM, MLIR, CUDA, Triton
+  - **Machine Learning**: PyTorch, TensorFlow, Keras, JAX, Hugging Face
+  - **Proof Assistants**: [Lean](https://lean-lang.org/), [Rocq Prover](https://coq.inria.fr/)
   - **Fullstack**: MERN, SQL, Angular, Vue, AJAX, Flask
-  - **Other**: [Rocq Prover](https://coq.inria.fr/), Kubernetes, Docker, LaTeX, Git
+  - **Other**: Kubernetes, Docker
 
 ## Projects 🌱
 Check some of my larger public projects on GitHub including <a href="https://github.com/Saberchat/saberchat" target="_blank">Saberchat</a> (platform for schools & community organizations) and <a href="https://github.com/KabirSamsi/find-your-bird/" target="_blank">FindYourBird</a> (ID and information site for amateur birders). At some point I'll get them back on the internet. In my spare time, I like to hack on:
